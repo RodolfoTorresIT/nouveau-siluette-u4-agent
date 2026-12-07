@@ -1,0 +1,18 @@
+# Variables de entorno y llaves de API
+.env
+.env.local
+*.env
+
+# Archivos de Python y cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Entornos virtuales
+venv/
+env/
+ENV/
+
+# Archivos de Jupyter / Colab
+.ipynb_checkpoints/
